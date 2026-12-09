@@ -1,20 +1,20 @@
 {
-  "name": "universal_analytics_python3",
-  "package": "universal-analytics-python3",
-  "version": "1.0.0",
-  "title": "مكتبة universal_analytics_python3 — مكتبة universal_analytics للغة APL للغة APL",
-  "description": "مكتبة universal_analytics للغة APL. كلمات عربية للغة APL تلف حزمة universal_analytics.",
-  "entry": "universal_analytics_python3_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "universal-analytics-python3"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "universal_analytics_python3"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-universal_analytics_python3"
+ "name": "universal_analytics_python3",
+ "package": "universal-analytics-python3",
+ "version": "1.0.0",
+ "title": "مكتبة universal_analytics_python3 للغة APL",
+ "description": "مكتبة universal_analytics للغة APL. كلمات عربية للغة APL تلف حزمة universal_analytics.",
+ "entry": "universal_analytics_python3_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "universal-analytics-python3"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "universal_analytics_python3"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-universal_analytics_python3"
 }
